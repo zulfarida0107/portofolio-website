@@ -9,7 +9,7 @@
 </div>
 <!-- Footer Links from JSON -->
 <div class="flex flex-wrap items-center justify-center gap-6">
-<a class="text-label-badge font-label-badge text-on-surface-variant dark:text-inverse-on-surface hover:text-primary dark:hover:text-inverse-primary transition-colors active:scale-95" href="https://github.com/zulfarida0107-crypto" rel="noopener noreferrer" target="_blank">
+<a class="text-label-badge font-label-badge text-on-surface-variant dark:text-inverse-on-surface hover:text-primary dark:hover:text-inverse-primary transition-colors active:scale-95" href="https://github.com/zulfarida0107" rel="noopener noreferrer" target="_blank">
           GitHub
         </a>
 <a class="text-label-badge font-label-badge text-on-surface-variant dark:text-inverse-on-surface hover:text-primary dark:hover:text-inverse-primary transition-colors active:scale-95" href="https://www.linkedin.com/in/zulfa-rida-685714322" rel="noopener noreferrer" target="_blank">

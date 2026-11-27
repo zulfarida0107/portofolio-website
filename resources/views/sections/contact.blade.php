@@ -37,10 +37,10 @@
 <span class="text-body-sm font-bold text-primary mt-0.5 truncate max-w-full">@_afafaridaz</span>
 </a>
 <!-- GitHub Link -->
-<a class="p-4 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-colors border border-primary/10 flex flex-col items-center group" href="https://github.com/zulfarida0107-crypto" rel="noopener noreferrer" target="_blank">
+<a class="p-4 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-colors border border-primary/10 flex flex-col items-center group" href="https://github.com/zulfarida0107" rel="noopener noreferrer" target="_blank">
 <span class="material-symbols-outlined text-primary text-[26px] mb-2 group-hover:scale-110 transition-transform">terminal</span>
 <span class="text-xs text-outline font-medium">GitHub Repos</span>
-<span class="text-body-sm font-bold text-primary mt-0.5 truncate max-w-full">zulfarida0107-crypto</span>
+<span class="text-body-sm font-bold text-primary mt-0.5 truncate max-w-full">zulfarida0107</span>
 </a>
 </div>
 </div>

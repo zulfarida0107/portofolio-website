@@ -246,15 +246,15 @@ Real Event Deployment: CCIT CREATION (2-Day Live Booth Exhibition)
   <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
   <span>Tonton Demo YouTube</span>
 </a>
-<a class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-full bg-surface-container-lowest text-primary border border-primary/20 font-label-lg text-xs sm:text-sm font-semibold hover:bg-surface-variant transition-all shadow-xs" href="https://github.com/zulfarida0107-crypto/ta-ci4-web-coffeeshop" rel="noopener noreferrer" target="_blank">
+<a class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-full bg-surface-container-lowest text-primary border border-primary/20 font-label-lg text-xs sm:text-sm font-semibold hover:bg-surface-variant transition-all shadow-xs" href="https://github.com/zulfarida0107/ta-ci4-web-coffeeshop" rel="noopener noreferrer" target="_blank">
   <span class="material-symbols-outlined text-[18px]">code</span>
   <span>Github (ta-ci4-web-coffeeshop)</span>
 </a>
-<a class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-full bg-surface-container-lowest text-primary border border-primary/20 font-label-lg text-xs sm:text-sm font-semibold hover:bg-surface-variant transition-all shadow-xs" href="https://github.com/zulfarida0107-crypto/ta-flutter-aplikasi-coffeeshop" rel="noopener noreferrer" target="_blank">
+<a class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-full bg-surface-container-lowest text-primary border border-primary/20 font-label-lg text-xs sm:text-sm font-semibold hover:bg-surface-variant transition-all shadow-xs" href="https://github.com/zulfarida0107/ta-flutter-aplikasi-coffeeshop" rel="noopener noreferrer" target="_blank">
   <span class="material-symbols-outlined text-[18px]">code</span>
   <span>Github (ta-flutter-aplikasi-coffeeshop)</span>
 </a>
-<a class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-full bg-surface-container-lowest text-primary border border-primary/20 font-label-lg text-xs sm:text-sm font-semibold hover:bg-surface-variant transition-all shadow-xs" href="https://github.com/zulfarida0107-crypto/ta-server-coffeeshop" rel="noopener noreferrer" target="_blank">
+<a class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-full bg-surface-container-lowest text-primary border border-primary/20 font-label-lg text-xs sm:text-sm font-semibold hover:bg-surface-variant transition-all shadow-xs" href="https://github.com/zulfarida0107/ta-server-coffeeshop" rel="noopener noreferrer" target="_blank">
   <span class="material-symbols-outlined text-[18px]">code</span>
   <span>Github (ta-server-coffeeshop)</span>
 </a>
@@ -324,7 +324,7 @@ Real Event Deployment: CCIT CREATION (2-Day Live Booth Exhibition)
   <span class="material-symbols-outlined text-[18px]">photo_library</span>
   <span>Preview</span>
 </button>
-<a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full bg-surface-container-lowest text-primary border border-primary/20 font-label-lg text-label-lg font-semibold hover:bg-surface-variant transition-all shadow-xs" href="https://github.com/zulfarida0107-crypto/bisindo-gesture" rel="noopener noreferrer" target="_blank">
+<a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full bg-surface-container-lowest text-primary border border-primary/20 font-label-lg text-label-lg font-semibold hover:bg-surface-variant transition-all shadow-xs" href="https://github.com/zulfarida0107/bisindo-gesture" rel="noopener noreferrer" target="_blank">
   <span class="material-symbols-outlined text-[18px]">code</span>
   <span>Github</span>
 </a>
