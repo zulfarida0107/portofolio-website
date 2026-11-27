@@ -74,6 +74,10 @@
 <span class="material-symbols-outlined text-[18px]">article</span>
 <span data-i18n="hero_btn_cv">Download CV (PDF)</span>
 </a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-surface-container-lowest text-primary border border-primary/20 font-label-lg text-label-lg font-bold shadow-md hover:bg-surface-variant hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer" href="/images/docs/Zulfarida_Portfolio_Showcase.pdf" download="Zulfarida_Portfolio_Showcase.pdf" target="_blank">
+<span class="material-symbols-outlined text-[18px]">slideshow</span>
+<span>Portfolio Deck (PDF)</span>
+</a>
 </div>
 <!-- Mini Pills Row -->
 <div class="flex flex-wrap items-center gap-2 pt-2 text-surface-container text-body-sm font-body-sm">
