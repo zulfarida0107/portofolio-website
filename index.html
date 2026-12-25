@@ -3786,5 +3786,47 @@ document.addEventListener('keydown', function(e) {
   }
 });
 </script>
+<!-- GSAP & ScrollTrigger Animations -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  if (typeof gsap === 'undefined') return;
+  gsap.registerPlugin(ScrollTrigger);
+
+  // 1. Hero Entrance Timeline
+  const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+  heroTl
+    .from('#hero h1', { y: 28, opacity: 0, duration: 0.7, clearProps: 'all' })
+    .from('#hero .lg\\:col-span-7 > div:nth-child(1) > .inline-block', { y: 18, opacity: 0, duration: 0.55, clearProps: 'all' }, '-=0.4')
+    .from('#hero .lg\\:col-span-7 > div:nth-child(2)', { y: 22, opacity: 0, duration: 0.6, clearProps: 'all' }, '-=0.35')
+    .from('#hero .lg\\:col-span-7 > div:nth-child(3) > a', { y: 16, opacity: 0, duration: 0.45, stagger: 0.1, clearProps: 'all' }, '-=0.35')
+    .from('#hero .lg\\:col-span-5', { y: 28, scale: 0.96, opacity: 0, duration: 0.75, clearProps: 'all' }, '-=0.55');
+
+  // 2. Scroll Reveal for Sections
+  gsap.utils.toArray('section[id]').forEach(function(section) {
+    gsap.fromTo(
+      section,
+      { y: 30, opacity: 0 },
+      {
+        y: 0,
+        opacity: 1,
+        duration: 0.7,
+        ease: 'power2.out',
+        clearProps: 'transform,opacity',
+        scrollTrigger: {
+          trigger: section,
+          start: 'top 90%',
+          once: true,
+        },
+      }
+    );
+  });
+
+  window.addEventListener('hashchange', function() {
+    setTimeout(function() { ScrollTrigger.refresh(); }, 150);
+  });
+});
+</script>
 </body>
 </html>
